@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Ti 🌻</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(#020111,#191621);
+overflow:hidden;
+font-family:"Trebuchet MS";
+}
+
+.estrellas{
+position:absolute;
+width:100%;
+height:100%;
+background-image:radial-gradient(white 1px, transparent 1px);
+background-size:60px 60px;
+animation:estrellas 40s linear infinite;
+opacity:.6;
+}
+
+@keyframes estrellas{
+from{transform:translateY(0);}
+to{transform:translateY(1000px);}
+}
+
+.container{
+position:relative;
+text-align:center;
+}
+
+.titulo{
+color:#ffd700;
+font-size:38px;
+margin-bottom:80px;
+animation:aparecer 3s ease;
+text-shadow:0 0 10px gold;
+}
+
+@keyframes aparecer{
+from{opacity:0; transform:translateY(-20px);}
+to{opacity:1;}
+}
+
+.jardin{
+display:flex;
+gap:50px;
+justify-content:center;
+align-items:flex-end;
+}
+
+.flor{
+position:relative;
+width:120px;
+height:200px;
+display:flex;
+justify-content:center;
+align-items:flex-end;
+}
+
+.tallo{
+width:8px;
+height:0;
+background:linear-gradient(#0f0,#064e3b);
+border-radius:10px;
+animation:crecerTallo 3s forwards;
+}
+
+@keyframes crecerTallo{
+to{height:120px;}
+}
+
+.centro{
+width:35px;
+height:35px;
+background:#5c3a00;
+border-radius:50%;
+position:absolute;
+top:20px;
+z-index:3;
+box-shadow:0 0 10px #000;
+animation:aparecerFlor 3s forwards;
+}
+
+.petalo{
+position:absolute;
+width:35px;
+height:60px;
+background:linear-gradient(#ffd000,#ffb300);
+border-radius:50%;
+transform-origin:bottom center;
+opacity:0;
+animation:aparecerFlor 3s forwards;
+}
+
+@keyframes aparecerFlor{
+to{opacity:1;}
+}
+
+/* pétalos alrededor */
+
+.petalo:nth-child(1){ transform:rotate(0deg) translateY(-40px);}
+.petalo:nth-child(2){ transform:rotate(45deg) translateY(-40px);}
+.petalo:nth-child(3){ transform:rotate(90deg) translateY(-40px);}
+.petalo:nth-child(4){ transform:rotate(135deg) translateY(-40px);}
+.petalo:nth-child(5){ transform:rotate(180deg) translateY(-40px);}
+.petalo:nth-child(6){ transform:rotate(225deg) translateY(-40px);}
+.petalo:nth-child(7){ transform:rotate(270deg) translateY(-40px);}
+.petalo:nth-child(8){ transform:rotate(315deg) translateY(-40px);}
+
+.flor-top{
+position:absolute;
+top:0;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.brillo{
+position:absolute;
+width:200px;
+height:200px;
+background:radial-gradient(circle, rgba(255,255,0,.2), transparent);
+animation:brillar 4s infinite;
+}
+
+@keyframes brillar{
+0%{opacity:.2}
+50%{opacity:.6}
+100%{opacity:.2}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="estrellas"></div>
+
+<div class="container">
+
+<div class="titulo">Para Ti - Te Amo 🌻</div>
+
+<div class="jardin">
+
+<div class="flor">
+<div class="tallo"></div>
+
+<div class="flor-top">
+
+<div class="brillo"></div>
+
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+
+<div class="centro"></div>
+
+</div>
+</div>
+
+<div class="flor">
+<div class="tallo"></div>
+
+<div class="flor-top">
+
+<div class="brillo"></div>
+
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+
+<div class="centro"></div>
+
+</div>
+</div>
+
+<div class="flor">
+<div class="tallo"></div>
+
+<div class="flor-top">
+
+<div class="brillo"></div>
+
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+<div class="petalo"></div>
+
+<div class="centro"></div>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
